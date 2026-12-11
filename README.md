@@ -1,1 +1,1 @@
-<img width="2092" height="752" alt="Banner neon do coelhinho HI_KALEB" src="https://github.com/user-attachments/assets/58305e74-7aa0-49a2-8dea-1ed51f7c6314" />
+<img width="1344" height="756" alt="Gemini_Generated_Image_klvfpcklvfpcklvf" src="https://github.com/user-attachments/assets/d495efee-00be-4b03-8ac8-c83b0b2896cb" />
