@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-label="Rodapé">
+<defs>
+  <clipPath id="card"><rect width="1000" height="140" rx="28"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a14"/><stop offset=".55" stop-color="#0e1330"/><stop offset="1" stop-color="#090c1b"/></linearGradient>
+  <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#06b6d4"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
+  <linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="520" y2="0" spreadMethod="repeat">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset=".33" stop-color="#22d3ee"/><stop offset=".66" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="520 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+</defs>
+<style>
+  text{font-family:'Segoe UI','SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif}
+  .a{animation:a 11s linear infinite}.b{animation:b 15s linear infinite}.c{animation:c 8s linear infinite}
+  @keyframes a{to{transform:translateX(-500px)}}
+  @keyframes b{from{transform:translateX(-700px)}to{transform:translateX(0)}}
+  @keyframes c{to{transform:translateX(-400px)}}
+  .fade{opacity:0;animation:f 1.2s ease .2s forwards}
+  @keyframes f{to{opacity:1}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1000" height="140" fill="url(#bg)"/>
+  <path class="b" d="M0 98 Q175 80 350 98 T700 98 T1050 98 T1400 98 T1750 98 T2100 98 T2450 98 T2800 98 L2800 140 L0 140 Z" fill="url(#w1)" opacity=".22"/>
+  <path class="a" d="M0 104 Q125 88 250 104 T500 104 T750 104 T1000 104 T1250 104 T1500 104 T1750 104 T2000 104 T2250 104 T2500 104 L2500 140 L0 140 Z" fill="url(#w1)" opacity=".32"/>
+  <path class="c" d="M0 114 Q100 103 200 114 T400 114 T600 114 T800 114 T1000 114 T1200 114 T1400 114 T1600 114 T1800 114 T2000 114 T2200 114 L2200 140 L0 140 Z" fill="url(#w1)" opacity=".45"/>
+  <text class="fade" x="500" y="56" text-anchor="middle" font-size="22" font-weight="700" fill="url(#tg)">Obrigado por passar por aqui</text>
+  <text class="fade" x="500" y="82" text-anchor="middle" font-size="13" fill="#94a3b8" letter-spacing="1.5">ADSON KALEBE · 2026</text>
+</g>
+<rect x=".75" y=".75" width="998.5" height="138.5" rx="27.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

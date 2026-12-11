@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Adson Kalebe, desenvolvedor">
+<defs>
+  <clipPath id="card"><rect width="1000" height="320" rx="28"/></clipPath>
+  <clipPath id="pc"><rect x="40" y="36" width="920" height="248" rx="32"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070a14"/><stop offset=".55" stop-color="#0e1330"/><stop offset="1" stop-color="#090c1b"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".4" stop-color="#fff" stop-opacity=".08"/>
+    <stop offset=".7" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/>
+  </linearGradient>
+  <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="520" y2="0" spreadMethod="repeat">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset=".33" stop-color="#22d3ee"/><stop offset=".66" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="520 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#fff" fill-opacity=".07"/></pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+</defs>
+<style>
+  text{font-family:'Segoe UI','SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+  .orb{animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate}
+  .o1{animation-name:d1;animation-duration:13s}
+  .o2{animation-name:d2;animation-duration:16s}
+  .o3{animation-name:d3;animation-duration:11s}
+  @keyframes d1{to{transform:translate(520px,110px)}}
+  @keyframes d2{to{transform:translate(-470px,-120px)}}
+  @keyframes d3{to{transform:translate(-320px,-150px)}}
+  .sweep{animation:sweep 7s ease-in-out infinite}
+  @keyframes sweep{0%{transform:translateX(-260px) skewX(-20deg)}55%,100%{transform:translateX(1100px) skewX(-20deg)}}
+  .rise{opacity:0;animation:rise 1s ease forwards}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .r{opacity:0;animation:role 9s infinite}
+  .r2{animation-delay:3s}.r3{animation-delay:6s}
+  @keyframes role{0%{opacity:0;transform:translateY(10px)}6%,30%{opacity:1;transform:translateY(0)}36%,100%{opacity:0;transform:translateY(-10px)}}
+  .pulse{animation:pulse 1.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+  .ring{transform-box:fill-box;transform-origin:center;animation:ring 2s ease-out infinite}
+  @keyframes ring{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.2);opacity:0}}
+  .cl{opacity:0;animation:cl .6s ease forwards}
+  @keyframes cl{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+  .caret{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .float{animation:float 5s ease-in-out infinite alternate}
+  @keyframes float{to{transform:translateY(-6px)}}
+</style>
+
+<g clip-path="url(#card)">
+  <rect width="1000" height="320" fill="url(#bg)"/>
+  <rect width="1000" height="320" fill="url(#dots)"/>
+  <circle class="orb o1" cx="170" cy="70" r="120" fill="#7c3aed" opacity=".7" filter="url(#blur)"/>
+  <circle class="orb o2" cx="830" cy="270" r="130" fill="#06b6d4" opacity=".55" filter="url(#blur)"/>
+  <circle class="orb o3" cx="560" cy="310" r="100" fill="#ec4899" opacity=".5" filter="url(#blur)"/>
+
+  <!-- painel de vidro -->
+  <rect x="40" y="36" width="920" height="248" rx="32" fill="#05070f" fill-opacity=".38"/>
+  <rect x="40" y="36" width="920" height="248" rx="32" fill="url(#glass)"/>
+  <rect x="41" y="37" width="918" height="110" rx="31" fill="url(#glass)" opacity=".55"/>
+  <g clip-path="url(#pc)"><rect class="sweep" x="0" y="0" width="170" height="320" fill="url(#sheen)"/></g>
+  <rect x="40.75" y="36.75" width="918.5" height="246.5" rx="31.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="90" y="37" width="820" height="1.5" fill="url(#spec)"/>
+
+  <!-- status -->
+  <g class="rise" style="animation-delay:.1s">
+    <rect x="90" y="62" width="232" height="30" rx="15" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".18"/>
+    <circle class="ring" cx="109" cy="77" r="4" fill="#4ade80"/>
+    <circle class="pulse" cx="109" cy="77" r="4" fill="#4ade80"/>
+    <text x="123" y="82" font-size="13" fill="#cbd5e1">disponível para projetos</text>
+  </g>
+
+  <!-- texto -->
+  <text class="rise" style="animation-delay:.25s" x="91" y="134" font-size="17" fill="#94a3b8" letter-spacing="3">olá, eu sou</text>
+  <text class="rise" style="animation-delay:.4s" x="88" y="198" font-size="68" font-weight="800" letter-spacing="-1.5" fill="url(#tg)">Adson Kalebe</text>
+  <g font-size="24" font-weight="500" fill="#e2e8f0">
+    <text class="r r1" x="91" y="248"><tspan fill="#22d3ee">› </tspan>Desenvolvedor Web</text>
+    <text class="r r2" x="91" y="248"><tspan fill="#a78bfa">› </tspan>Criador de interfaces</text>
+    <text class="r r3" x="91" y="248"><tspan fill="#f472b6">› </tspan>React · TypeScript · Firebase</text>
+  </g>
+
+  <!-- janela de código -->
+  <g class="float">
+    <rect x="650" y="68" width="270" height="180" rx="18" fill="#0a0e1c" fill-opacity=".78" stroke="#fff" stroke-opacity=".16"/>
+    <rect x="651" y="69" width="268" height="40" rx="17" fill="#fff" fill-opacity=".04"/>
+    <circle cx="674" cy="89" r="5" fill="#ff5f57"/><circle cx="692" cy="89" r="5" fill="#febc2e"/><circle cx="710" cy="89" r="5" fill="#28c840"/>
+    <text class="mono" x="734" y="93" font-size="12" fill="#64748b">kaleb.js</text>
+    <g class="mono" font-size="15">
+      <text class="cl" style="animation-delay:1.0s" x="672" y="136"><tspan fill="#c084fc">const</tspan> <tspan fill="#e2e8f0">dev</tspan> <tspan fill="#94a3b8">= {</tspan></text>
+      <text class="cl" style="animation-delay:1.4s" x="692" y="162"><tspan fill="#22d3ee">nome</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">"Adson"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text class="cl" style="animation-delay:1.8s" x="692" y="188"><tspan fill="#22d3ee">foco</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">"web"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text class="cl" style="animation-delay:2.2s" x="692" y="214"><tspan fill="#22d3ee">café</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#f472b6">Infinity</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text class="cl" style="animation-delay:2.6s" x="672" y="238" fill="#94a3b8">};</text>
+      <rect class="caret" x="696" y="225" width="8" height="15" fill="#22d3ee" fill-opacity=".8"/>
+    </g>
+  </g>
+</g>
+</svg>
