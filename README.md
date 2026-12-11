@@ -1,1 +1,1 @@
-<img width="1344" height="756" alt="Gemini_Generated_Image_dfumukdfumukdfum" src="https://github.com/user-attachments/assets/52789d52-dac6-48e2-8d72-5618546637ba" />
+<img width="1600" height="640" alt="Gemini_Generated_Image_r0ndnjr0ndnjr0nd" src="https://github.com/user-attachments/assets/3309b1d1-c215-4700-a895-fdb186f58224" />
