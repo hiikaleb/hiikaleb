@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184" role="img" aria-label="Stack">
+<defs>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".25" stop-color="#a5f3fc" stop-opacity=".12"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset=".75" stop-color="#fbcfe8" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+  <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#fff" fill-opacity=".06"/></pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+
+  <clipPath id="card"><rect width="1000" height="184" rx="30"/></clipPath>
+  <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+</defs>
+<style>
+  text{font-family:'Inter','SF Pro Display','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+  .orb{animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate}
+  .o1{animation-name:d1;animation-duration:14s}.o2{animation-name:d2;animation-duration:17s}
+  @keyframes d1{to{transform:translate(600px,20px)}}
+  @keyframes d2{to{transform:translate(-560px,-10px)}}
+  .pop{opacity:0;animation:pop .7s cubic-bezier(.2,.9,.3,1.2) forwards}
+  @keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .fl{animation:fl 3.6s ease-in-out infinite alternate}
+  @keyframes fl{to{transform:translateY(-4px)}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1000" height="184" fill="#000"/>
+  <rect width="1000" height="184" fill="url(#dots)"/>
+  <circle class="orb o1" cx="100" cy="92" r="100" fill="#fff" opacity=".15" filter="url(#blur)"/>
+  <circle class="orb o2" cx="900" cy="92" r="100" fill="#cfe0ff" opacity=".12" filter="url(#blur)"/>
+  <g class="pop" style="animation-delay:0.00s"><g class="fl" style="animation-delay:0.00s">
+    <rect x="82.0" y="44" width="134" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="82.0" y="44" width="134" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="98.0" y="45" width="102" height="1.2" fill="url(#spec)"/>
+    <circle cx="103.0" cy="64" r="3" fill="#fff" opacity=".85"/>
+    <text x="116.0" y="69.5" font-size="15" font-weight="600" fill="#e4e4e7">JavaScript</text>
+  </g></g>
+  <g class="pop" style="animation-delay:0.12s"><g class="fl" style="animation-delay:0.45s">
+    <rect x="230.0" y="44" width="134" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="230.0" y="44" width="134" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="246.0" y="45" width="102" height="1.2" fill="url(#spec)"/>
+    <circle cx="251.0" cy="64" r="3" fill="#fff" opacity=".85"/>
+    <text x="264.0" y="69.5" font-size="15" font-weight="600" fill="#e4e4e7">TypeScript</text>
+  </g></g>
+  <g class="pop" style="animation-delay:0.24s"><g class="fl" style="animation-delay:0.90s">
+    <rect x="378.0" y="44" width="90" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="378.0" y="44" width="90" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="394.0" y="45" width="58" height="1.2" fill="url(#spec)"/>
+    <circle cx="399.0" cy="64" r="3" fill="#fff" opacity=".85"/>
+    <text x="412.0" y="69.5" font-size="15" font-weight="600" fill="#e4e4e7">React</text>
+  </g></g>
+  <g class="pop" style="animation-delay:0.36s"><g class="fl" style="animation-delay:1.35s">
+    <rect x="482.0" y="44" width="116" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="482.0" y="44" width="116" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="498.0" y="45" width="84" height="1.2" fill="url(#spec)"/>
+    <circle cx="503.0" cy="64" r="3" fill="#fff" opacity=".85"/>
+    <text x="516.0" y="69.5" font-size="15" font-weight="600" fill="#e4e4e7">Firebase</text>
+  </g></g>
+  <g class="pop" style="animation-delay:0.48s"><g class="fl" style="animation-delay:1.80s">
+    <rect x="612.0" y="44" width="90" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="612.0" y="44" width="90" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="628.0" y="45" width="58" height="1.2" fill="url(#spec)"/>
+    <circle cx="633.0" cy="64" r="3" fill="#fff" opacity=".85"/>
+    <text x="646.0" y="69.5" font-size="15" font-weight="600" fill="#e4e4e7">HTML5</text>
+  </g></g>
+  <g class="pop" style="animation-delay:0.60s"><g class="fl" style="animation-delay:2.25s">
+    <rect x="716.0" y="44" width="81" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="716.0" y="44" width="81" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="732.0" y="45" width="49" height="1.2" fill="url(#spec)"/>
+    <circle cx="737.0" cy="64" r="3" fill="#fff" opacity=".85"/>
+    <text x="750.0" y="69.5" font-size="15" font-weight="600" fill="#e4e4e7">CSS3</text>
+  </g></g>
+  <g class="pop" style="animation-delay:0.72s"><g class="fl" style="animation-delay:0.30s">
+    <rect x="811.0" y="44" width="107" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="811.0" y="44" width="107" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="827.0" y="45" width="75" height="1.2" fill="url(#spec)"/>
+    <circle cx="832.0" cy="64" r="3" fill="#fff" opacity=".85"/>
+    <text x="845.0" y="69.5" font-size="15" font-weight="600" fill="#e4e4e7">Node.js</text>
+  </g></g>
+  <g class="pop" style="animation-delay:0.84s"><g class="fl" style="animation-delay:0.75s">
+    <rect x="464.0" y="100" width="72" height="40" rx="20" fill="#000" fill-opacity=".55"/>
+    <rect x="464.0" y="100" width="72" height="40" rx="20" fill="url(#cg)" stroke="url(#edge)" stroke-width="1.2"/>
+    <rect x="480.0" y="101" width="40" height="1.2" fill="url(#spec)"/>
+    <circle cx="485.0" cy="120" r="3" fill="#fff" opacity=".85"/>
+    <text x="498.0" y="125.5" font-size="15" font-weight="600" fill="#e4e4e7">Git</text>
+  </g></g>
+</g>
+<rect x=".75" y=".75" width="998.5" height="182.5" rx="29.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

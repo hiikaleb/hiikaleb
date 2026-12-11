@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="176" viewBox="0 0 320 176" role="img" aria-label="Portfólio">
+<defs>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".25" stop-color="#a5f3fc" stop-opacity=".12"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset=".75" stop-color="#fbcfe8" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+  <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#fff" fill-opacity=".06"/></pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+
+  <clipPath id="c"><rect x="3" y="3" width="314" height="170" rx="26"/></clipPath>
+  <filter id="b2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<style>
+  text{font-family:'Inter','SF Pro Display','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+  .in{opacity:0;animation:appear .8s ease 0s forwards}
+  @keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .orb{animation:mv 7s ease-in-out infinite alternate}
+  @keyframes mv{to{transform:translate(170px,60px)}}
+  .sw{animation:sw 6s ease-in-out 0s infinite}
+  @keyframes sw{0%{transform:translateX(-120px) skewX(-20deg)}50%,100%{transform:translateX(420px) skewX(-20deg)}}
+  .ar{animation:ar 1.8s ease-in-out infinite}
+  @keyframes ar{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}
+</style>
+<g class="in">
+  <g clip-path="url(#c)">
+    <rect x="3" y="3" width="314" height="170" fill="#000"/>
+    <circle class="orb" cx="60" cy="40" r="60" fill="#fff" opacity=".2" filter="url(#b2)"/>
+    <rect x="3" y="3" width="314" height="170" fill="url(#glass)"/>
+    <rect class="sw" x="0" y="0" width="70" height="180" fill="url(#sheen)"/>
+  </g>
+  <rect x="3.75" y="3.75" width="312.5" height="168.5" rx="25.5" fill="none" stroke="url(#edge)" stroke-width="1.3"/>
+  <rect x="40" y="4" width="240" height="1.2" fill="url(#spec)"/>
+  <text x="28" y="40" font-size="12" fill="#6b7178" letter-spacing="3">01</text>
+  <text x="292" y="40" font-size="11" fill="#6b7178" letter-spacing="3" text-anchor="end">SITE</text>
+  <text x="28" y="108" font-size="22" font-weight="700" fill="#fafafa" letter-spacing="-.4">Portfólio</text>
+  <text x="28" y="132" font-size="13.5" fill="#9aa0a6">Meu site pessoal</text>
+  <g transform="translate(278,138)"><g class="ar" fill="none" stroke="#e4e4e7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 14L14 0M4 0h10v10"/></g></g>
+</g>
+</svg>
