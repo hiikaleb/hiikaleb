@@ -7,15 +7,21 @@
 
 </div>
 
-Editor de vídeo e estudante de programação.
+<br>
 
-<img src="assets/h-ferramentas.svg" alt="01 Ferramentas" width="100%">
+<img src="assets/h-ferramentas.svg" alt="01 Ferramentas">
 
-**Vídeo** &nbsp; `Premiere` `After Effects`<br>
-**Código** &nbsp; `JavaScript` `Python`
+<img src="assets/row-video.svg" alt="Vídeo: Premiere, After Effects"><br>
+<img src="assets/row-codigo.svg" alt="Código: JavaScript, Python">
 
-<img src="assets/h-contato.svg" alt="02 Contato" width="100%">
+<img src="assets/h-contato.svg" alt="02 Contato">
 
-**E-mail** &nbsp; [adsonkalebe@gmail.com](mailto:adsonkalebe@gmail.com)<br>
-**Site** &nbsp; [hikaleb.web.app](https://hikaleb.web.app)<br>
-**LinkedIn** &nbsp; [adson-kalebe](https://www.linkedin.com/in/adson-kalebe/)
+<a href="mailto:adsonkalebe@gmail.com"><img src="assets/btn-email.svg" alt="E-mail" height="48"></a>
+<a href="https://hikaleb.web.app"><img src="assets/btn-site.svg" alt="Site" height="48"></a>
+<a href="https://www.linkedin.com/in/adson-kalebe/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48"></a>
+
+<br>
+
+<div align="center">
+<sub><code>EDITOR DE VÍDEO · ESTUDANTE DE PROGRAMAÇÃO</code></sub>
+</div>
