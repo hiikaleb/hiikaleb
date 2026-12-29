@@ -1,27 +1,10 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/capa-light.svg"><img src="assets/capa-dark.svg" alt="hi_kaleb: o nome sendo editado numa linha do tempo" width="100%"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="HI_KALEB" width="100%">
-</picture>
+### Editor de vídeo e estudante de programação em Barreiras, Bahia.
 
-</div>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/video-light.svg"><img src="assets/video-dark.svg" alt="Vídeo: Premiere e After Effects" width="420"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/codigo-light.svg"><img src="assets/codigo-dark.svg" alt="Código: JavaScript e Python" width="420"></picture>
 
-<br>
-
-<img src="assets/h-ferramentas.svg" alt="01 Ferramentas">
-
-<img src="assets/row-video.svg" alt="Vídeo: Premiere, After Effects"><br>
-<img src="assets/row-codigo.svg" alt="Código: JavaScript, Python">
-
-<img src="assets/h-contato.svg" alt="02 Contato">
-
-<a href="mailto:adsonkalebe@gmail.com"><img src="assets/btn-email.svg" alt="E-mail" height="48"></a>
-<a href="https://hikaleb.web.app"><img src="assets/btn-site.svg" alt="Site" height="48"></a>
-<a href="https://www.linkedin.com/in/adson-kalebe/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48"></a>
-
-<br>
-
-<div align="center">
-<sub><code>EDITOR DE VÍDEO · ESTUDANTE DE PROGRAMAÇÃO</code></sub>
-</div>
+<a href="mailto:adsonkalebe@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/email-light.svg"><img src="assets/email-dark.svg" alt="E-mail" width="278"></picture></a>
+<a href="https://hikaleb.web.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/site-light.svg"><img src="assets/site-dark.svg" alt="Site" width="278"></picture></a>
+<a href="https://www.linkedin.com/in/adson-kalebe/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/linkedin-light.svg"><img src="assets/linkedin-dark.svg" alt="LinkedIn" width="278"></picture></a>
